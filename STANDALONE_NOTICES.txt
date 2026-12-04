@@ -1,0 +1,26 @@
+ATICA - Manufacturing Calculations (Windows application) - notices
+=================================================================
+
+ATICA is free software licensed under the GNU General Public License v3.0 only
+(ATICA-LICENSE-GPL-3.0.txt). It comes with NO WARRANTY, as described in that licence.
+
+Source code: https://github.com/falconinformatics/atica  (the source of version X.Y.Z is the
+Git tag vX.Y.Z). Contact: info@falconinformatics.com.
+
+Unlike the Python package, this application REDISTRIBUTES third-party software:
+
+* Python (CPython) and the libraries shipped with it - PSF licence and the notices in
+  Python-LICENSE.txt. https://www.python.org/
+* Qt 6 and PySide6 / Shiboken6 (Qt for Python), (C) The Qt Company Ltd and contributors -
+  available under LGPL-3.0, GPL-2.0, GPL-3.0 or a commercial licence. They are used here under
+  open-source terms and are included as separate, replaceable DLL files in the _internal folder.
+  Qt itself contains third-party code: https://doc.qt.io/qt-6/licenses-used-in-qt.html
+  Source code: https://download.qt.io/official_releases/
+* PyInstaller bootloader - GPL-2.0-or-later with an exception that permits distributing the
+  bundled application under any licence. https://pyinstaller.org/
+* openpyxl and et_xmlfile - MIT licence.
+* Microsoft Visual C++ runtime libraries, as redistributed by Python and Qt.
+* The installer is created with Inno Setup (C) Jordan Russell, Martijn Laan.
+  https://jrsoftware.org/isinfo.php
+
+Exact component versions are listed in COMPONENTS.txt.

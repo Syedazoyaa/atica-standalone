@@ -1,0 +1,8 @@
+build/
+dist/
+.venv-build/
+__pycache__/
+*.pyc
+*.log
+Thumbs.db
+Desktop.ini

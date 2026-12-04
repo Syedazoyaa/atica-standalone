@@ -1,0 +1,6 @@
+# Tools and bundled libraries of the Windows application, pinned for reproducible builds.
+# ATICA itself is NOT listed: scripts\build_app.ps1 installs it from the source repository.
+PySide6==6.12.0
+openpyxl==3.1.5
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.10
